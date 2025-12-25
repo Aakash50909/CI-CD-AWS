@@ -1,2 +1,2 @@
 # OrderNest-CI-CD-backend-aws
-## Using AWS for deployment of the project 
+## To Compare GitHub Pages CI-CD with AWS Deployed
